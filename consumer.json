@@ -1,0 +1,5 @@
+[
+  {"id":"C001","name":"Aman Kumar","address":"Block A, Vellore","type":"electricity","monthly_readings":[120,135,140,128,142,150]},
+  {"id":"C002","name":"Priya Sharma","address":"Block B, Vellore","type":"water","monthly_readings":[20,18,22,15,17,19]},
+  {"id":"C003","name":"Rohit Singh","address":"Block C, Vellore","type":"gas","monthly_readings":[45,50,49,52,48,55]}
+]
